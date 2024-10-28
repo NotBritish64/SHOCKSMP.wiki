@@ -1,1 +1,1 @@
-You can download every single **shocksmp** season
+**Shocksmp** Seasons:
